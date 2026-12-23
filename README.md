@@ -1,4 +1,6 @@
 
+> **Notice / 迁移提示**: This integration has been merged into [**vaughan-zeng/xiaomi_protocol**](https://github.com/vaughan-zeng/xiaomi_protocol) (HACS-ready, actively maintained). This legacy repository is archived for historical reference.
+
 # Xiaomi Rice Cooker
 
 This is a custom component for home assistant to integrate the Xiaomi Rice Cooker.
